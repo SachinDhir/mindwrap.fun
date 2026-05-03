@@ -1,0 +1,47 @@
+[
+  {
+    "id": "res_001",
+    "title": "Decision-Making Framework Guide",
+    "description": "A comprehensive guide to structured decision-making frameworks including SWOT analysis, decision matrices, and cost-benefit analysis.",
+    "thumbnail": "https://images.unsplash.com/photo-1552664730-d307ca884978?w=400&h=300&fit=crop",
+    "wordpressUrl": "https://example.com/decision-making-framework",
+    "category": "Decision Making",
+    "downloadCount": 1250
+  },
+  {
+    "id": "res_002",
+    "title": "Financial Literacy Workbook",
+    "description": "Interactive workbook covering budgeting, investing, debt management, and financial planning with real-world examples.",
+    "thumbnail": "https://images.unsplash.com/photo-1554224311-beee415c15c7?w=400&h=300&fit=crop",
+    "wordpressUrl": "https://example.com/financial-literacy",
+    "category": "Financial Thinking",
+    "downloadCount": 2840
+  },
+  {
+    "id": "res_003",
+    "title": "Critical Thinking Exercises",
+    "description": "50+ exercises designed to improve logical reasoning, identify fallacies, and strengthen analytical thinking skills.",
+    "thumbnail": "https://images.unsplash.com/photo-1516321318423-f06f70504c8a?w=400&h=300&fit=crop",
+    "wordpressUrl": "https://example.com/critical-thinking",
+    "category": "Logical Reasoning",
+    "downloadCount": 1890
+  },
+  {
+    "id": "res_004",
+    "title": "Problem-Solving Toolkit",
+    "description": "Step-by-step guide to root cause analysis, brainstorming techniques, and creative problem-solving methodologies.",
+    "thumbnail": "https://images.unsplash.com/photo-1552664730-d307ca884978?w=400&h=300&fit=crop",
+    "wordpressUrl": "https://example.com/problem-solving",
+    "category": "Problem Solving",
+    "downloadCount": 1560
+  },
+  {
+    "id": "res_005",
+    "title": "Leadership & Decision Making",
+    "description": "Explore how great leaders make decisions under pressure, manage teams, and navigate complex organizational challenges.",
+    "thumbnail": "https://images.unsplash.com/photo-1552664730-d307ca884978?w=400&h=300&fit=crop",
+    "wordpressUrl": "https://example.com/leadership-decisions",
+    "category": "Decision Making",
+    "downloadCount": 2100
+  }
+]

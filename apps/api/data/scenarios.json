@@ -1,0 +1,101 @@
+[
+  {
+    "id": "sc_001",
+    "title": "Budget Crisis",
+    "context": "You're a project manager facing unexpected budget cuts mid-project.",
+    "steps": [
+      {
+        "question": "Your project budget is cut by 30%. What's your first action?",
+        "options": [
+          "Immediately lay off team members",
+          "Analyze project scope and identify non-critical features to cut",
+          "Request an emergency meeting with stakeholders to explain impact",
+          "Continue as planned and hope for additional funding"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Before communicating with stakeholders, you need to understand what's actually feasible. Analyzing scope first gives you concrete options to present.",
+        "category": "Project Management"
+      },
+      {
+        "question": "After identifying cuts, how should you communicate with your team?",
+        "options": [
+          "Send an email listing all the cuts without explanation",
+          "Hold a meeting explaining the situation, the cuts, and how it affects their work",
+          "Wait until the last minute to announce changes",
+          "Let HR handle all communication"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Transparent communication builds trust and helps the team understand the reasoning behind difficult decisions.",
+        "category": "Leadership"
+      }
+    ],
+    "difficulty": "Medium",
+    "timeLimit": 45
+  },
+  {
+    "id": "sc_002",
+    "title": "Team Conflict Resolution",
+    "context": "Two key team members have a conflict that's affecting project productivity.",
+    "steps": [
+      {
+        "question": "You notice tension between two developers. What's your approach?",
+        "options": [
+          "Ignore it and hope it resolves itself",
+          "Take sides with whoever you think is right",
+          "Meet with each person individually to understand their perspective",
+          "Call them out publicly in the next team meeting"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Individual conversations allow you to understand both sides without creating defensiveness or public embarrassment.",
+        "category": "Conflict Resolution"
+      },
+      {
+        "question": "After hearing both sides, you find they have legitimate concerns. Next step?",
+        "options": [
+          "Tell them to work it out themselves",
+          "Facilitate a joint conversation with clear ground rules and focus on solutions",
+          "Reassign one of them to a different team",
+          "Document the conflict for HR"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Facilitated dialogue with a focus on shared goals and solutions is more effective than avoidance or separation.",
+        "category": "Leadership"
+      }
+    ],
+    "difficulty": "Hard",
+    "timeLimit": 60
+  },
+  {
+    "id": "sc_003",
+    "title": "Customer Complaint Handling",
+    "context": "A major client is unhappy with the quality of your deliverable.",
+    "steps": [
+      {
+        "question": "The client sends an angry email about quality issues. What do you do first?",
+        "options": [
+          "Respond immediately defending your work",
+          "Wait a few days before responding",
+          "Take time to understand the specific issues before responding",
+          "Forward it to your manager without reading it carefully"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Understanding the specific issues allows you to respond thoughtfully and demonstrate that you take their concerns seriously.",
+        "category": "Customer Service"
+      },
+      {
+        "question": "After investigation, you find some issues are valid but others are misunderstandings. How do you respond?",
+        "options": [
+          "Admit all issues are your fault to appease them",
+          "Deny all issues and blame the client",
+          "Acknowledge valid issues, explain misunderstandings, and propose solutions",
+          "Offer a full refund immediately"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Honest acknowledgment of real issues combined with clarification of misunderstandings builds credibility and trust.",
+        "category": "Communication"
+      }
+    ],
+    "difficulty": "Easy",
+    "timeLimit": 30
+  }
+]
